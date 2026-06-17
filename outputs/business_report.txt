@@ -1,0 +1,25 @@
+
+BUSINESS SALES PERFORMANCE REPORT
+
+Total Sales: $2,297,200.86
+Total Profit: $286,397.02
+Total Orders: 5009
+Profit Margin: 12.47%
+
+Top Region: West
+Top Category: Technology
+Top Product: Canon imageCLASS 2200 Advanced Copier
+
+BUSINESS INSIGHTS:
+1. West is the highest revenue generating region.
+2. Technology is the best performing category.
+3. Canon imageCLASS 2200 Advanced Copier generates the highest sales.
+4. High discounts negatively affect profitability.
+5. Revenue increases significantly during peak shopping periods.
+
+RECOMMENDATIONS:
+1. Increase inventory before peak seasons.
+2. Invest more in profitable categories.
+3. Improve low-performing regions.
+4. Reduce high discount dependency.
+5. Promote best-selling products.
